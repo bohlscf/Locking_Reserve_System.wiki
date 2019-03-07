@@ -1,4 +1,5 @@
 **Written Proposal**
+
 **Main Goal and Functionality**
 Our goal is to create a locker system that can lock and unlock a locker from a pass code. LEDs on the locker will directly show whether a locker is being used. Furthermore, we will use an app to tell a person which lockers are available and which lockers are already in use. This can be done by using a pressure sensor and determining whether a locker is actually locked. 
 
