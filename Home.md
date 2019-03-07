@@ -9,3 +9,9 @@ One feature we will include is the ability to notify someone when an object is l
 **Basic Plan**: 
 The first step is building a locker, most likely out of cardboard or Legos, and allow a pass code to unlock and lock it. Next, a pressure sensor will need to be added to detect whether it is actually being used. From here, we can light up LEDs to show if a locker is available. Once the basic locking system is in place, we will add more sophistication to our locker. We will include the feature that detects if an object was left in the locker and then an app will need to be created to show what lockers are available. The app will be improved so that a person can reserve the locker straight from the app.
 
+Charley:
+
+Hao: 
+
+Weipeng: 
+
