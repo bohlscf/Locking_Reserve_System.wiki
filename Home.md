@@ -15,3 +15,5 @@ Hao: Mobile App
 
 Weipeng: Building locker and pressure sensor
 
+**Circuit Diagram**
+![](https://github.com/bohlscf/Locking_Reserve_System/blob/master/SmartLocker_circuitdiagram.PNG)
