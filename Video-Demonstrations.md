@@ -1,5 +1,5 @@
-**Locker Without Keypad** - _(place description here)_
+**Locker Without Keypad** - _(place description here)_  
 Here is the link
 
-**Locker With Keypad** - _(place description here)_
+**Locker With Keypad** - _(place description here)_  
 Here is the link
