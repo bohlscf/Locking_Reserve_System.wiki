@@ -1,5 +1,5 @@
-**Locker Without Keypad** - _(place description here)_  
+**Locker Without Keypad** - _(description of how the process works. Describing verbally what is happening in the video)_  
 Here is the link
 
-**Locker With Keypad** - _(place description here)_  
+**Locker With Keypad** - _(description of how the process works. Describing verbally what is happening in the video)_  
 Here is the link
