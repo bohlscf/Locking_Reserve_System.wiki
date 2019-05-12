@@ -25,8 +25,10 @@ Wires, LEDs, Buzzer, Tape ~ $1 (Charley, Hao, Weipeng)
 
 **What We Spent Specifically for Project** = $11.50
 
+
 ## Time We Spent
 **Total Man Hours** = 89 hours
+
 
 **Logging of Our Time**
 
