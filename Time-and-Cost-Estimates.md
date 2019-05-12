@@ -1,4 +1,4 @@
-### Cost of Supplies
+## Cost of Supplies
 Many of the supplies used were already owned by one of us or was borrowed from Dr. Peterson. Who owns it is specified after each item.
 
 ESP 12E = $6.50 (Bought)
@@ -25,7 +25,7 @@ Wires, LEDs, Buzzer, Tape ~ $1 (Charley, Hao, Weipeng)
 
 **What We Spent Specifically for Project** = $11.50
 
-### Time We Spent
+## Time We Spent
 **Total Man Hours** = 89 hours
 
 **Logging of Our Time**
