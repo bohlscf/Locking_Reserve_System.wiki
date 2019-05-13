@@ -13,7 +13,7 @@ Pressure Sensor = $15 (Borrowed)
 
 Servo = $4 (Charley) 
 
-Legos = **?** (Weipeng)
+Legos = $20 (Weipeng)
 
 9V battery & Connector = $2.50 (Hao & Charley)
 
