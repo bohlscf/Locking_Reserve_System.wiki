@@ -28,7 +28,7 @@ A few problems that we faced along the way was:
 * Correct messages being displayed on the LCD.
 * Although we attempted to compact our design to a PCB, we were unable to get it working.
 
-
+![Here is the picture](https://github.com/bohlscf/Locking_Reserve_System/blob/master/PCB%20Design.jpg)
 
 ## Next Steps & Unsolved Problems
 Some improvements that we could have made if we had more time would be to:
