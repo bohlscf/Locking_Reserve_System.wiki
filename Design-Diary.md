@@ -6,6 +6,13 @@ This is our first time to make the app communicate with Arduino.
 _(I will look back our agenda notes to work on this page - Charley)_
 
 ## Design Before the App
-Weipeng completed our first task which was to build our basic locker out of legos. Charley used a servo motor to create a way to lock and unlock our locker and then started working on the keypad. The early keypad design allowed the user to reserve the locker, verify their reservation by a preset password, lock and unlock the locker, set a new password and reset their guess. Three LEDs showed whether the locker was reserved and if the locker was open. 
+A few tasks that we completed for our original design was:
+* Weipeng built our basic locker out of legos. 
+* Charley used a servo motor to create a way to lock and unlock our locker 
+* Charley created the original keypad design which allowed the user to reserve the locker, verify their reservation by a preset password, lock and unlock the locker, set a new password and reset their guess
+* Three LEDs showed whether the locker was reserved and if the locker was open. 
 
-One of the problems we faced during this step was the 'A', 'B', 'C', and 'D' on our keypad stopped working so we were forced to adjust our code. As a quick fix, we used '0' as the way to open the 
+One of the problems we faced during this step was the 'A', 'B', 'C', and 'D' on our keypad stopped working so we were forced to adjust our code. As a quick fix, we used '0' as the way to close the locker and reserve the locker. This first system had some flaws, besides the fact that the app was not working yet. First, we could not unreserve the locker, so the locker could only be used once. Another flaw was that the locker did not generate a random number which meant you had to know the preset number to unlock the locker.
+
+## Design With the App
+Our app design started out as a website where you could turn on and off leds from the 
