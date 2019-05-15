@@ -21,7 +21,7 @@ PCB = $5 (Bought & Unused)
 
 Wires, LEDs, Buzzer, Tape ~ $1 (Charley, Hao, Weipeng)
 
-**Total Cost to Prototype** = $84.50 **(plus legos)**
+**Total Cost to Prototype** = $104.50
 
 **What We Spent Specifically for Project** = $11.50
 
