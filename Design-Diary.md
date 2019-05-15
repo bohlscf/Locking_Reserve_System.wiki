@@ -15,6 +15,6 @@ A few tasks that we completed for our original design was:
 One of the problems we faced during this step was the 'A', 'B', 'C', and 'D' on our keypad stopped working so we were forced to adjust our code. As a quick fix, we used '0' as the way to close the locker and reserve the locker. This first system had some flaws, besides the fact that the app was not working yet. First, we could not unreserve the locker, so the locker could only be used once. Another flaw was that the locker did not generate a random number which meant you had to know the preset number to unlock the locker.
 
 ## Design With the App
-Our app design started out as a website created by Hao from the ESP 12E board where you could turn on and off LEDs from your phone. 
+Our app design started out as a website created by Hao from the ESP 12E board where you could turn on and off LEDs from your phone. The main problem
 
 ## What Our Next Steps Would Be
