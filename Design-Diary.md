@@ -15,6 +15,11 @@ A few tasks that we completed for our original design was:
 One of the problems we faced during this step was the 'A', 'B', 'C', and 'D' on our keypad stopped working so we were forced to adjust our code. As a quick fix, we used '0' as the way to close the locker and reserve the locker. This first system had some flaws, besides the fact that the app was not working yet. First, we could not unreserve the locker, so the locker could only be used once. Another flaw was that the locker did not generate a random number which meant you had to know the preset number to unlock the locker.
 
 ## Design With the App
-Our app design started out as a website created by Hao from the ESP 12E board where you could turn on and off LEDs from your phone. The main problem
+Our app design started out as a website created by Hao from the ESP 12E board where you could turn on and off LEDs from your phone. The main problem we faced here was sending the reserved information from the ESP 12E to the Arduino Uno. The solution we used was directly connecting a wire to the analog input of the arduino to determine if the locker was reserved. Next, Weipeng created an app where you could reserve and unreserve the locker.
+
+LCD (Arduino Mega), pressure sensor, random number
 
 ## What Our Next Steps Would Be
+Some improvements that we could have made if we had more time would be to:
+* Send the random number passcode to the app or generate it from the app
+* Have option of using the app or keypad to open locker
