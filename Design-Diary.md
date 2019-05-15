@@ -25,7 +25,10 @@ Some of the other improvements we made was:
 
 A few problems that we faced along the way was:
 * Generating and displaying a random number.
-* 
+* Correct messages being displayed on the LCD.
+* Although we attempted to compact our design to a PCB, we were unable to get it working.
+
+
 
 ## Next Steps & Unsolved Problems
 Some improvements that we could have made if we had more time would be to:
@@ -35,5 +38,5 @@ Some improvements that we could have made if we had more time would be to:
 * 
 
 Here are a few problems that we could not find solutions for:
-* PCB
+* 
 * 
