@@ -23,3 +23,7 @@ LCD (Arduino Mega), pressure sensor, random number
 Some improvements that we could have made if we had more time would be to:
 * Send the random number passcode to the app or generate it from the app
 * Have option of using the app or keypad to open locker
+* 
+* 
+* 
+* 
