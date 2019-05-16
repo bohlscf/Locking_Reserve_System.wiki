@@ -1,6 +1,6 @@
 ## Design Before the App
 A few tasks that we completed for our original design was:
-* Weipeng built our basic locker out of legos and app.
+* Weipeng built our basic locker out of legos.
 * Charley used a servo motor to create a way to lock and unlock our locker.
 * Charley created the original keypad design which allowed the user to reserve the locker, verify their reservation by a preset password, lock and unlock the locker, set a new password and reset their guess.
 * Three LEDs showed whether the locker was reserved and if the locker was open. 
