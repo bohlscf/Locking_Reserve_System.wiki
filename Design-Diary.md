@@ -31,5 +31,5 @@ Some improvements that we could have made if we had more time would be to:
 * Change the passcode when you lock in and reserve the locker.
 
 **Here are a few problems that we could not find solutions for:**
-Let the passcode from the Arduino equal to the passcode on the app.
-Send the passcode to the website to record that instead of a constant passcode.
+* Let the passcode from the Arduino equal to the passcode on the app.
+* Send the passcode to the website to record that instead of a constant passcode.
