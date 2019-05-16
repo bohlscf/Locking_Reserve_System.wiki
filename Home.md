@@ -12,5 +12,8 @@ The video demonstrations page contains the links to our two final product videos
 ### Time and Cost Estimates
 Here is where you can see how much our locker would cost to prototype and how much money we actually spent on it. The time section shows the total amount of time that we spent on the project along with a log showing what days we worked on it.
 
+### App
+We will display the function of the app, and show the feedback when the bottom be pressed, we also will explain why we design the app like that.
+
 ### References
 This page contains links to all the sources that we used for our project.
