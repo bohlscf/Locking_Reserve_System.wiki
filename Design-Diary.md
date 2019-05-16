@@ -1,8 +1,3 @@
-_(This page will talk about the process that we went through and the problems we faced)_
-
-About app.
-This is our first time to make the app communicate with Arduino.
-
 ## Design Before the App
 A few tasks that we completed for our original design was:
 * Weipeng built our basic locker out of legos. 
@@ -32,9 +27,5 @@ A few problems that we faced along the way was:
 Some improvements that we could have made if we had more time would be to:
 * Send the random number pass code to the app or generate it from the app.
 * Have option of using the app or keypad to open locker.
-* 
-* 
 
-Here are a few problems that we could not find solutions for:
-* 
-* 
+**Here are a few problems that we could not find solutions for:**
