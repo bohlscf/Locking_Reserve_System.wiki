@@ -1,0 +1,1 @@
+This page will display the function of the app.
