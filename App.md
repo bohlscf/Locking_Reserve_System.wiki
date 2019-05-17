@@ -8,8 +8,8 @@ This page will display the function of the app.
 * ![Here is the picture](https://github.com/bohlscf/Locking_Reserve_System/blob/Testing/2.png)
 * In this page, you will know the passcode of your locker, you need that to open the locker when you come back.
 * The second button is reserved, which means you own the locker right now, It also notices other people, this locker is using.
-* Then you can control the locker open and lock by press the button'Lock it' and 'unlock it'. It also will show the image to notice you the situation of the locker.
+* Then you can control the locker open and lock by press the button 'lock it' and 'unlock it'. It also will show the image to notice you the situation of the locker.
 * ![Here is the picture](https://github.com/bohlscf/Locking_Reserve_System/blob/Testing/3.png)
-* You should press the 'Log out' button when you leave, it will reserve the locker.
+* You should press the 'Log out' button when you leave, it will unreserve the locker.
 
 *When you want to take the item from the locker during the break, You can go to the main page to enter the order of your locker. Then enter the passcode you get before. Thus the screen will switch to the manager page.
